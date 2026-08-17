@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f7f8fc" />
+    <title>Taskflow — A simple to-do list</title>
+  </head>
+  <body>
+    <main class="app-shell">
+      <section class="todo-card" aria-labelledby="page-title">
+        <header class="hero">
+          <div class="brand-mark" aria-hidden="true">✓</div>
+          <div>
+            <p class="eyebrow">YOUR DAY, IN FOCUS</p>
+            <h1 id="page-title">Taskflow</h1>
+            <p class="subtitle">A little space for the things that matter.</p>
+          </div>
+        </header>
+
+        <form class="add-form" id="add-form">
+          <label class="sr-only" for="task-input">Add a task</label>
+          <input
+            id="task-input"
+            name="task"
+            type="text"
+            maxlength="160"
+            autocomplete="off"
+            placeholder="What needs doing?"
+            required
+          />
+          <button class="add-button" type="submit">Add task</button>
+        </form>
+
+        <div class="list-header">
+          <p class="task-count" id="task-count" aria-live="polite">0 tasks</p>
+          <button class="clear-button" id="clear-completed" type="button" hidden>
+            Clear completed
+          </button>
+        </div>
+
+        <div class="task-list" id="task-list" aria-live="polite"></div>
+
+        <div class="empty-state" id="empty-state">
+          <div class="empty-icon" aria-hidden="true">✦</div>
+          <h2>Nothing on your list yet</h2>
+          <p>Add your first task above and make today feel lighter.</p>
+        </div>
+
+        <p class="status-message" id="status-message" role="status" aria-live="polite"></p>
+      </section>
+
+      <footer class="app-footer">
+        <span>Private by design</span>
+        <span class="footer-dot" aria-hidden="true">•</span>
+        <span>Your tasks stay in this browser</span>
+      </footer>
+    </main>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
